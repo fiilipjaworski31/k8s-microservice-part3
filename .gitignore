@@ -1,0 +1,11 @@
+# Sensitive files
+nginx-app/config-files/.htpasswd
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
